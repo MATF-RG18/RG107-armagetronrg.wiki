@@ -1,3 +1,7 @@
-Odradjeno ove nedelje: iscrtavanje zida (traga) za igracima.
+Nedelja 4: 
 
-Naredna nedelja: implementacija kolizije i kretanje kamere za igracem.
+Iscrtavanje zida (traga) za igracima.
+
+Nedelja 5: 
+
+Implementacija kretanja kamere za igracem.
