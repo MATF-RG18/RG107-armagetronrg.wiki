@@ -2,6 +2,6 @@ Nedelja 3:
 
 Ubaceni igraci i njihovo kretanje.
 
-Sledeca nedelja:
+Nedelja 4:
 
 Iscrtavanje zidova (tragova) kuda su igraci prosli.
