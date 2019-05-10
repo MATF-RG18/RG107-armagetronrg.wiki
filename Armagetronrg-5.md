@@ -1,6 +1,8 @@
 ### Nedelja 5:
 
-Implementirano iscrtavanje zida (traga) igraca kuda su prosli. (Slike player 1 wins i player 2 wins su placeholderi u ovom momentu)
+Implementirano iscrtavanje zida (traga) igraca kuda su prosli. (Slike player 1 wins i player 2 wins su placeholderi u ovom momentu).
+
+Promenjena biblioteka za ucitavanje tekstura.
 
 ### Nedelja 6:
 
